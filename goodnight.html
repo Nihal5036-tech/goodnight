@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A beautiful virtual good night message to end your day with warmth and love.">
+    <title>Good Night Ishitaaaaaa ✨ Sweet Dreams</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Quicksand:wght@300;400;500;600&family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="goodnight.css">
+</head>
+<body>
+    <!-- Night Sky Canvas -->
+    <canvas id="starCanvas"></canvas>
+
+    <!-- Moon -->
+    <div class="moon" id="moon">
+        <div class="moon-crater moon-crater-1"></div>
+        <div class="moon-crater moon-crater-2"></div>
+        <div class="moon-crater moon-crater-3"></div>
+        <div class="moon-glow"></div>
+    </div>
+
+    <!-- Shooting Stars Container -->
+    <div id="shootingStars"></div>
+
+    <!-- Fireflies Container -->
+    <div id="fireflies"></div>
+
+    <!-- Clouds -->
+    <div class="clouds">
+        <div class="cloud cloud-1"></div>
+        <div class="cloud cloud-2"></div>
+        <div class="cloud cloud-3"></div>
+    </div>
+
+    <!-- Mountains Silhouette -->
+    <div class="landscape">
+        <svg class="mountains" viewBox="0 0 1440 320" preserveAspectRatio="none">
+            <path d="M0,320 L0,260 Q120,180 240,220 Q360,140 480,200 Q550,100 650,180 Q720,80 800,160 Q900,60 1000,150 Q1100,90 1200,170 Q1300,120 1440,200 L1440,320 Z" fill="rgba(10,10,30,0.8)"/>
+            <path d="M0,320 L0,280 Q180,220 300,260 Q420,200 540,250 Q660,180 780,230 Q900,170 1020,220 Q1140,190 1260,240 Q1350,210 1440,250 L1440,320 Z" fill="rgba(15,15,40,0.9)"/>
+        </svg>
+        <!-- Trees Silhouette -->
+        <div class="trees">
+            <div class="tree" style="left: 5%; height: 80px;"></div>
+            <div class="tree" style="left: 8%; height: 100px;"></div>
+            <div class="tree" style="left: 12%; height: 70px;"></div>
+            <div class="tree" style="left: 25%; height: 90px;"></div>
+            <div class="tree" style="left: 28%; height: 110px;"></div>
+            <div class="tree" style="left: 45%; height: 75px;"></div>
+            <div class="tree" style="left: 48%; height: 95px;"></div>
+            <div class="tree" style="left: 65%; height: 85px;"></div>
+            <div class="tree" style="left: 68%; height: 105px;"></div>
+            <div class="tree" style="left: 82%; height: 70px;"></div>
+            <div class="tree" style="left: 85%; height: 90px;"></div>
+            <div class="tree" style="left: 92%; height: 80px;"></div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="content-wrapper" id="contentWrapper">
+        <!-- Scene 1: Opening -->
+        <section class="scene scene-active" id="scene1">
+            <div class="scene-content">
+                <div class="greeting-icon">🌙</div>
+                <h1 class="main-title">
+                    <span class="title-line">Good</span>
+                    <span class="title-line title-accent">Night</span>
+                </h1>
+                <p class="subtitle">The stars are whispering <em>Ishitaaaaaa</em> tonight...</p>
+                <div class="scroll-hint" id="scrollHint">
+                    <span>Tap to continue</span>
+                    <div class="scroll-arrow">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 5v14M5 12l7 7 7-7"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Scene 2: Sweet Message -->
+        <section class="scene" id="scene2">
+            <div class="scene-content">
+                <div class="message-card glass-card">
+                    <div class="card-sparkle">✨</div>
+                    <p class="message-text">
+                        Hey <strong>Ishitaaaaaa</strong> 💜 — as the moon rises and the world grows quiet, I hope you know that today — no matter how it went — you did your best, and that's more than enough.
+                    </p>
+                </div>
+                <div class="floating-hearts">
+                    <span class="heart" style="--delay: 0s; --x: -20px;">💜</span>
+                    <span class="heart" style="--delay: 1s; --x: 30px;">💫</span>
+                    <span class="heart" style="--delay: 2s; --x: -40px;">🌟</span>
+                    <span class="heart" style="--delay: 0.5s; --x: 50px;">💜</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Scene 3: Affirmation -->
+        <section class="scene" id="scene3">
+            <div class="scene-content">
+                <div class="quote-block">
+                    <div class="quote-mark">"</div>
+                    <p class="quote-text">Let go of everything that weighs on your mind. Tomorrow is a brand new canvas, and tonight is for healing, for peace, for you.</p>
+                    <div class="quote-mark closing">"</div>
+                </div>
+                <div class="zen-circle">
+                    <div class="zen-ring ring-1"></div>
+                    <div class="zen-ring ring-2"></div>
+                    <div class="zen-ring ring-3"></div>
+                    <div class="zen-core">🕊️</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Scene 4: Warm Wishes -->
+        <section class="scene" id="scene4">
+            <div class="scene-content">
+                <div class="wishes-container">
+                    <h2 class="wishes-title">Tonight, I wish you Ishitaaaaaa...</h2>
+                    <div class="wish-items">
+                        <div class="wish-item" style="--delay: 0.2s;">
+                            <span class="wish-icon">🌿</span>
+                            <span class="wish-text">Peaceful thoughts</span>
+                        </div>
+                        <div class="wish-item" style="--delay: 0.4s;">
+                            <span class="wish-icon">☁️</span>
+                            <span class="wish-text">Soft, cozy dreams</span>
+                        </div>
+                        <div class="wish-item" style="--delay: 0.6s;">
+                            <span class="wish-icon">🌸</span>
+                            <span class="wish-text">A heart full of warmth</span>
+                        </div>
+                        <div class="wish-item" style="--delay: 0.8s;">
+                            <span class="wish-icon">🌊</span>
+                            <span class="wish-text">Calm that wraps you gently</span>
+                        </div>
+                        <div class="wish-item" style="--delay: 1.0s;">
+                            <span class="wish-icon">⭐</span>
+                            <span class="wish-text">A tomorrow even brighter</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Scene 5: Final Goodbye -->
+        <section class="scene" id="scene5">
+            <div class="scene-content">
+                <div class="final-message">
+                    <div class="moon-small">🌙</div>
+                    <h2 class="final-title">Sweet Dreams</h2>
+                    <p class="final-text">
+                        Close your eyes Ishitaaaaaa, take a deep breath, and drift into a world of beautiful dreams. The night is gentle, and it's holding you safe.
+                    </p>
+                    <div class="final-signature">
+                        <span class="sig-text">Good night Ishitaaaaaa, sleep tight</span>
+                        <span class="sig-emoji">💜🌙✨</span>
+                    </div>
+                </div>
+                <div class="lullaby-waves">
+                    <div class="wave wave-1"></div>
+                    <div class="wave wave-2"></div>
+                    <div class="wave wave-3"></div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Navigation Dots -->
+    <div class="nav-dots" id="navDots">
+        <button class="nav-dot active" data-scene="0" id="navDot0" aria-label="Scene 1"></button>
+        <button class="nav-dot" data-scene="1" id="navDot1" aria-label="Scene 2"></button>
+        <button class="nav-dot" data-scene="2" id="navDot2" aria-label="Scene 3"></button>
+        <button class="nav-dot" data-scene="3" id="navDot3" aria-label="Scene 4"></button>
+        <button class="nav-dot" data-scene="4" id="navDot4" aria-label="Scene 5"></button>
+    </div>
+
+    <!-- Ambient Sound Toggle -->
+    <button class="sound-toggle" id="soundToggle" aria-label="Toggle ambient sound">
+        <span class="sound-icon">🔇</span>
+    </button>
+
+    <script src="goodnight.js"></script>
+</body>
+</html>
